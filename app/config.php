@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Configuración del escape room ROOT ACCESS.
  *

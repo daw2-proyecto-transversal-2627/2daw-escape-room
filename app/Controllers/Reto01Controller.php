@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Controlador de la sala 01 – El portero HTTP
  *
@@ -24,13 +25,49 @@ class Reto01Controller extends Controlador
 
     public function mostrar(): void
     {
+        if (Partida::estaSuperado(self::ID)) {
+            $this->mostrarSuperado(self::ID);
+            return;
+        }
+        $reto = new Reto01();
+        $reto->cargar(__DIR__ . '/../../data/http_codigos.csv');
+        $ids = Partida::obtenerSeleccion(self::ID);
+        if ($ids === null) {
+            $ids = $reto->seleccionarAleatorias(self::NUM_PREGUNTAS);
+            Partida::guardarSeleccion(self::ID, $ids);
+        }
+        $this->render('retos/reto01', []);
+
         // Provisional: borrad esta línea cuando empecéis
-        $this->render('comun/construccion', ['retoId' => self::ID, 'titulo' => Config::sala(self::ID)['titulo']]);
+        //$this->render('comun/construccion', ['retoId' => self::ID, 'titulo' => Config::sala(self::ID)['titulo']]);
     }
 
     public function comprobar(): void
     {
+        if (Partida::estaSuperado(self::ID)) {
+            $this->mostrarSuperado(self::ID);
+            return;
+        }
+        $reto = $this->cargarReto();
+        $ids = Partida::obtenerSeleccion(self::ID);
+        if ($ids === null) {              // POST sin haber pasado por el GET
+            $this->redirigir(self::ID);
+        }
+
+        if ($reto->comprobar($ids, $_POST)) {
+            $recompensa = Partida::crearRecompensa(self::ID, $reto->getPuntos());
+            Partida::marcarSuperado(self::ID, $recompensa);
+            $this->redirigir(self::ID);
+        }
+
         // Provisional
         $this->mostrar();
+    }
+
+    private function cargarReto(): Reto01
+    {
+        $reto = new Reto01();
+        $reto->cargar(__DIR__ . '/../../data/http_codigos.csv');
+        return $reto;
     }
 }

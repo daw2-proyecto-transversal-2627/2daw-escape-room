@@ -7,7 +7,7 @@ Un usuario identificado pero sin rol de administrador intenta borrar a otro usua
 PHP lanza una excepción no capturada y no se puede generar la respuesta;500;Error interno del servidor
 La web antigua se ha trasladado para siempre a un dominio nuevo;301;Redirección permanente, la que le gusta a los buscadores
 Una API REST crea correctamente un recurso nuevo con POST;201;Created
-Se envía un formulario a una ruta que solo acepta GET;405;Method Not Allowed
+Se envía un formulario a una ruta que solo acepta GETSe envía un formulario a una ruta que solo acepta GET;405;Method Not Allowed
 La petición trae un JSON mal formado que el servidor no entiende;400;Bad Request
 Nginx no recibe una respuesta válida de PHP-FPM porque el servicio está caído;502;Bad Gateway: el que está detrás no contesta bien
 El navegador ya tiene el recurso en caché y no ha cambiado;304;Not Modified

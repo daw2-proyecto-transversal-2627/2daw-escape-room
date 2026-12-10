@@ -24,13 +24,61 @@ class Reto04Controller extends Controlador
 
     public function mostrar(): void
     {
-        // Provisional: borrad esta línea cuando empecéis
-        $this->render('comun/construccion', ['retoId' => self::ID, 'titulo' => Config::sala(self::ID)['titulo']]);
+        if (Partida::estaSuperado(self::ID)) {
+            $this->mostrarSuperado(self::ID);
+            return;
+        }
+        $reto = new Reto04();
+        $reto->cargar(__DIR__ . '/../../data/secuencias.json'); 
+
+        $ids = Partida::obtenerSeleccion(self::ID);
+         if ($ids === null){
+            $ids = $reto->seleccionarAleatorias(self::NUM_PREGUNTAS);
+            Partida::guardarSeleccion(self::ID, $ids);
+        }
+
+        $this->render('Retos/Reto04', [
+            'retoId'    => self::ID,
+            'titulo'    => Config::sala(self::ID)['titulo'],
+            'preguntas' => $reto->obtenerPreguntas($ids), 
+        ]);
+
+        
     }
+
 
     public function comprobar(): void
     {
-        // Provisional
-        $this->mostrar();
+          if (Partida::estaSuperado(self::ID)) {
+            $this->mostrarSuperado(self::ID);
+            return;
+    }
+     $reto = new Reto04();
+        $reto->cargar(__DIR__ . '/../../data/secuencias.json');
+        $ids = Partida::obtenerSeleccion(self::ID);
+
+         if ($ids === null){
+            $this->redirigir(self::ID);
+            return;
+        }
+        
+
+        if ($reto->comprobar($ids, $_POST)) {
+            $r = Partida::crearRecompensa(self::ID, $reto->getPuntos());
+            Partida::marcarSuperado(self::ID, $r);
+            $this->redirigir(self::ID);
+            return;
+        }
+
+        Partida::sumarIntento(self::ID);
+        $intentos = Partida::obtenerSeleccion(self::ID);
+
+        $this->render('Retos/reto04', [
+            'retoId'    => self::ID,
+            'titulo'    => Config::sala(self::ID)['titulo'],
+            'preguntas' => $reto->obtenerPreguntas($ids), 
+            'error'     => 'El orden no es correcto. Revisa los pasos e inténtalo de nuevo.',
+            'verPista' => Partida::intentos(self::ID) >= 2,
+        ]);
     }
 }

@@ -1,4 +1,4 @@
-<?php
+<?php 
 /**
  * Sala 04 – El despliegue desordenado
  * Fichero de datos: data/secuencias.json

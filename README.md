@@ -1,7 +1,7 @@
 # ROOT ACCESS – Escapa del servidor caído
 
 Escape room web en PHP (MVC + sesiones + lectura de ficheros) que programa entre todo el grupo de 2º DAW.
-Cada pareja construye **una sala** en 1 h 30 min; al final se integran todas y se juega.
+Cada pareja construye **una sala** en 1 h 30 min (bueno, o algo más...); al final se integran todas y se juega.
 
 ## Arrancar
 
@@ -10,9 +10,7 @@ php -S localhost:8000 -t public
 ```
 
 Abre <http://localhost:8000>. Para empezar una partida nueva: <http://localhost:8000/index.php?reiniciar=1>.
-Requiere PHP 8.1 o superior. El código común no usa funciones `mb_*`, así que funciona aunque la extensión
-`mbstring` no esté activada. Si vuestra sala necesita `mb_strtolower()`, `mb_str_split()`..., activadla en `php.ini`
-quitando el `;` de la línea `;extension=mbstring` y reiniciad el servidor. Comprobad qué extensiones tenéis con `php -m`.
+Requiere PHP 8.1 o superior.
 
 ## Qué tenéis que hacer
 

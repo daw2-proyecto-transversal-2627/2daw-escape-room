@@ -1,0 +1,10 @@
+[
+  { "id": "s1", "consulta": "SELECT COUNT(*) FROM empleados WHERE departamento = 'Desarrollo';", "resultado": "4", "pista": "Cuenta filas, no salarios" },
+  { "id": "s2", "consulta": "SELECT SUM(salario) FROM empleados WHERE ciudad = 'Castro';", "resultado": "83000", "pista": "Suma solo los de Castro" },
+  { "id": "s3", "consulta": "SELECT nombre FROM empleados ORDER BY salario DESC LIMIT 1;", "resultado": "Pablo", "pista": "DESC ordena de mayor a menor" },
+  { "id": "s4", "consulta": "SELECT departamento FROM empleados GROUP BY departamento HAVING COUNT(*) = 3;", "resultado": "Sistemas", "pista": "HAVING filtra los grupos, no las filas" },
+  { "id": "s5", "consulta": "SELECT COUNT(*) FROM empleados WHERE salario > 30000 AND alta < 2020;", "resultado": "3", "pista": "Tienen que cumplirse las dos condiciones" },
+  { "id": "s6", "consulta": "SELECT MAX(salario) - MIN(salario) FROM empleados;", "resultado": "17000", "pista": "La diferencia entre el que más y el que menos cobra" },
+  { "id": "s7", "consulta": "SELECT COUNT(DISTINCT ciudad) FROM empleados;", "resultado": "3", "pista": "DISTINCT elimina repetidos" },
+  { "id": "s8", "consulta": "SELECT AVG(salario) FROM empleados WHERE departamento = 'Diseño';", "resultado": "28500", "pista": "Media de los salarios de Diseño" }
+]

@@ -1,0 +1,11 @@
+id;nombre;departamento;salario;ciudad;alta
+1;Ane;Desarrollo;32000;Bilbao;2021
+2;Iker;Sistemas;29000;Santander;2019
+3;Lucía;Desarrollo;35000;Santander;2018
+4;Mikel;Diseño;27000;Bilbao;2022
+5;Sara;Sistemas;31000;Castro;2020
+6;Jon;Desarrollo;28000;Castro;2023
+7;Elena;Diseño;30000;Santander;2021
+8;Pablo;Desarrollo;41000;Bilbao;2016
+9;Nerea;Soporte;24000;Castro;2024
+10;Unai;Sistemas;33000;Bilbao;2017

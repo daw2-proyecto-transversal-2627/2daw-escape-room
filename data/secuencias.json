@@ -1,0 +1,71 @@
+[
+  {
+    "id": "peticion",
+    "titulo": "El viaje de una petición a una web PHP servida por Nginx",
+    "pasos": [
+      "El navegador resuelve el dominio a una IP (DNS o /etc/hosts)",
+      "El navegador abre una conexión TCP con el servidor en el puerto 80",
+      "El navegador envía la petición HTTP GET /index.php",
+      "Nginx elige el server block según su server_name",
+      "Nginx pasa la petición a PHP-FPM con fastcgi_pass",
+      "PHP-FPM ejecuta el script y devuelve el HTML generado",
+      "Nginx envía al navegador la respuesta con código 200"
+    ],
+    "pista": "Empieza antes de que el navegador sepa a qué IP conectarse"
+  },
+  {
+    "id": "pullrequest",
+    "titulo": "Contribuir a un proyecto de GitHub con un Pull Request",
+    "pasos": [
+      "git clone del repositorio",
+      "git switch -c reto-04 para crear la rama de trabajo",
+      "Programar y probar los cambios en local",
+      "git add de los ficheros modificados",
+      "git commit -m con un mensaje claro",
+      "git push -u origin reto-04",
+      "Abrir el Pull Request hacia main en GitHub"
+    ],
+    "pista": "Sin rama no hay Pull Request"
+  },
+  {
+    "id": "sesion",
+    "titulo": "La vida de una sesión PHP",
+    "pasos": [
+      "El usuario envía el formulario de login",
+      "PHP llama a session_start() y genera un identificador de sesión",
+      "El script guarda el usuario en $_SESSION",
+      "La respuesta llega al navegador con la cookie PHPSESSID",
+      "En la siguiente petición el navegador devuelve la cookie PHPSESSID",
+      "session_start() recupera $_SESSION a partir de ese identificador",
+      "Al cerrar sesión, session_destroy() elimina los datos"
+    ],
+    "pista": "La cookie solo lleva el identificador, los datos se quedan en el servidor"
+  },
+  {
+    "id": "prg",
+    "titulo": "El patrón Post/Redirect/Get en un formulario",
+    "pasos": [
+      "El usuario pide el formulario con GET",
+      "El servidor devuelve el formulario HTML",
+      "El usuario rellena el formulario y lo envía con POST",
+      "PHP valida los datos y los guarda",
+      "PHP responde con una redirección 302 usando header('Location: ...')",
+      "El navegador hace una nueva petición GET al listado",
+      "El usuario pulsa F5 y el formulario no se reenvía"
+    ],
+    "pista": "Post, Redirect, Get: el nombre ya dice el orden del final"
+  },
+  {
+    "id": "fetch",
+    "titulo": "Del clic al DOM: pedir datos al servidor con fetch",
+    "pasos": [
+      "El usuario pulsa el botón y se dispara el evento click",
+      "El manejador del evento llama a fetch('api/favoritos.php')",
+      "El servidor PHP responde con un JSON",
+      "Se resuelve la promesa y se llama a response.json()",
+      "Se recorren los datos recibidos",
+      "Se crean los elementos con createElement y se añaden al DOM"
+    ],
+    "pista": "Una promesa no tiene datos hasta que el servidor contesta"
+  }
+]

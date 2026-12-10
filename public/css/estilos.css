@@ -1,0 +1,123 @@
+/* ROOT ACCESS · estilos comunes (HECHO – no modificar).
+   Si vuestra sala necesita estilos propios, ponedlos en un <style> dentro de vuestra vista. */
+
+:root {
+    --fondo: #0d1117;
+    --panel: #161b22;
+    --borde: #30363d;
+    --texto: #e6edf3;
+    --tenue: #8b949e;
+    --verde: #3fb950;
+    --rojo: #f85149;
+    --ambar: #d29922;
+    --azul: #58a6ff;
+    --mono: ui-monospace, "Cascadia Code", "Fira Code", Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+}
+
+a { color: var(--azul); }
+
+/* Cabecera */
+.cabecera {
+    display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap;
+    padding: 1rem 1.5rem; border-bottom: 1px solid var(--borde); background: var(--panel);
+}
+.logo { text-decoration: none; font-family: var(--mono); }
+.logo-prompt { color: var(--verde); margin-right: .5rem; }
+.logo-titulo { color: var(--texto); font-weight: 700; font-size: 1.25rem; letter-spacing: .05em; }
+.logo-sub { color: var(--tenue); }
+
+/* Estructura */
+.layout { display: grid; grid-template-columns: 270px 1fr; min-height: calc(100vh - 120px); }
+@media (max-width: 800px) { .layout { grid-template-columns: 1fr; } }
+.contenido { padding: 1.5rem; max-width: 900px; }
+.contenedor { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+
+/* Menú */
+.menu { background: var(--panel); border-right: 1px solid var(--borde); padding: 1rem; }
+.menu ul { list-style: none; padding: 0; margin: 1rem 0; }
+.menu li a {
+    display: block; padding: .4rem .6rem; border-radius: 6px; text-decoration: none;
+    color: var(--texto); font-size: .92rem;
+}
+.menu li a:hover { background: #21262d; }
+.menu li a.actual { background: #1f6feb33; outline: 1px solid var(--azul); }
+.menu li a.hecha { color: var(--verde); }
+.menu li a.bloqueada { color: var(--tenue); }
+.menu li a.final { margin-top: .5rem; font-weight: 700; }
+.menu-estado { display: inline-block; width: 1.1rem; }
+.marcador { display: grid; gap: .2rem; font-size: .9rem; color: var(--tenue); }
+.marcador-num { color: var(--ambar); font-family: var(--mono); font-weight: 700; font-size: 1.1rem; }
+.marcador-tiempo { font-size: .8rem; }
+.reiniciar { font-size: .8rem; color: var(--tenue); }
+
+/* Tarjetas y textos */
+.tarjeta { background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem; }
+.tarjeta h1 { margin-top: .2rem; }
+.etiqueta { text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; color: var(--tenue); margin: 0; }
+.mono, code, pre { font-family: var(--mono); }
+pre {
+    background: #010409; border: 1px solid var(--borde); border-radius: 8px;
+    padding: 1rem; overflow-x: auto; font-size: .9rem;
+}
+.aviso { color: var(--ambar); }
+.error { color: var(--rojo); border-left: 3px solid var(--rojo); padding-left: .75rem; }
+.ok { color: var(--verde); border-left: 3px solid var(--verde); padding-left: .75rem; }
+.pista { color: var(--ambar); border-left: 3px solid var(--ambar); padding-left: .75rem; }
+.rojo { color: var(--rojo); }
+.verde { color: var(--verde); }
+
+/* Terminal decorativa */
+.terminal {
+    background: #010409; border: 1px solid var(--borde); border-radius: 8px;
+    padding: 1rem; font-family: var(--mono); font-size: .9rem; margin: 1rem 0;
+}
+.terminal p { margin: .15rem 0; }
+.prompt { color: var(--verde); }
+
+/* Formularios */
+form { margin-top: 1rem; }
+label { display: block; margin: .6rem 0 .2rem; }
+input[type="text"], input[type="number"], select, textarea {
+    background: #010409; color: var(--texto); border: 1px solid var(--borde);
+    border-radius: 6px; padding: .45rem .6rem; font: inherit;
+}
+input[type="text"]:focus, select:focus, textarea:focus { outline: 2px solid var(--azul); }
+.pregunta { border-top: 1px solid var(--borde); padding: 1rem 0; }
+.pregunta:first-of-type { border-top: none; }
+.opcion { display: block; margin: .3rem 0; cursor: pointer; }
+.boton, button {
+    display: inline-block; background: var(--verde); color: #04260f; border: none; border-radius: 6px;
+    padding: .6rem 1.2rem; font-weight: 700; text-decoration: none; cursor: pointer; font: inherit; font-weight: 700;
+}
+.boton:hover, button:hover { filter: brightness(1.1); }
+
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
+th, td { border: 1px solid var(--borde); padding: .4rem .6rem; text-align: left; }
+th { background: #21262d; }
+
+/* Recompensa y reto final */
+.recompensa { display: flex; gap: 3rem; flex-wrap: wrap; margin: 1.5rem 0; }
+.fragmento, .puntos { font-family: var(--mono); font-size: 2rem; font-weight: 700; margin: .2rem 0; }
+.fragmento { color: var(--verde); letter-spacing: .1em; }
+.puntos { color: var(--ambar); }
+.fichas { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+.ficha {
+    background: #010409; border: 1px solid var(--borde); border-radius: 8px; padding: .6rem .8rem;
+    display: flex; gap: .6rem; align-items: center; font-family: var(--mono);
+}
+.ficha.fija { color: var(--tenue); }
+.ficha.fija span { color: var(--ambar); }
+.reglas li { margin: .2rem 0; }
+.error-fatal h1 { color: var(--rojo); font-family: var(--mono); }
+
+.pie { text-align: center; color: var(--tenue); font-size: .8rem; padding: 1rem; border-top: 1px solid var(--borde); }

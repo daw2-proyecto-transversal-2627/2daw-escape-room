@@ -1,0 +1,14 @@
+[
+  { "id": "j1",  "codigo": "console.log(typeof null);", "salida": "object", "pista": "Un error histórico del lenguaje que nunca se corrigió" },
+  { "id": "j2",  "codigo": "console.log('5' + 3);", "salida": "53", "pista": "Con + gana la cadena" },
+  { "id": "j3",  "codigo": "const a = [3, 1, 10];\na.sort();\nconsole.log(a.join(','));", "salida": "1,10,3", "pista": "Sin función de comparación, sort() ordena como texto" },
+  { "id": "j4",  "codigo": "console.log('5' - 3);", "salida": "2", "pista": "La resta no sabe trabajar con cadenas" },
+  { "id": "j5",  "codigo": "console.log(0 == '');", "salida": "true", "pista": "== convierte los tipos antes de comparar" },
+  { "id": "j6",  "codigo": "console.log(0 === '');", "salida": "false", "pista": "=== también compara el tipo" },
+  { "id": "j7",  "codigo": "console.log([...'hola'].length);", "salida": "4", "pista": "El operador spread separa la cadena en caracteres" },
+  { "id": "j8",  "codigo": "console.log(typeof NaN);", "salida": "number", "pista": "Not a Number es... un número" },
+  { "id": "j9",  "codigo": "console.log(0.1 + 0.2 === 0.3);", "salida": "false", "pista": "Coma flotante" },
+  { "id": "j10", "codigo": "console.log(parseInt('12px'));", "salida": "12", "pista": "parseInt lee hasta encontrar algo que no es un dígito" },
+  { "id": "j11", "codigo": "console.log([1, 2, 3].map(x => x * 2).join('-'));", "salida": "2-4-6", "pista": "map transforma cada elemento" },
+  { "id": "j12", "codigo": "const nums = [5, 8, 12, 3];\nconsole.log(nums.filter(n => n > 4).length);", "salida": "3", "pista": "filter se queda con los que cumplen la condición" }
+]

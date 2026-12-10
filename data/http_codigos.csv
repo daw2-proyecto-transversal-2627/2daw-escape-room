@@ -1,0 +1,16 @@
+situacion;codigo;pista
+El usuario pide /admin sin haber iniciado sesión;401;Falta identificarse
+La página solicitada no existe en el servidor;404;El clásico de los enlaces rotos
+Tras procesar un formulario redirigimos al listado;302;Patrón PRG: redirección temporal
+Todo ha ido bien y se devuelve la página pedida;200;El código más feliz de todos
+Un usuario identificado pero sin rol de administrador intenta borrar a otro usuario;403;Sabemos quién eres, pero no puedes hacerlo
+PHP lanza una excepción no capturada y no se puede generar la respuesta;500;Error interno del servidor
+La web antigua se ha trasladado para siempre a un dominio nuevo;301;Redirección permanente, la que le gusta a los buscadores
+Una API REST crea correctamente un recurso nuevo con POST;201;Created
+Se envía un formulario a una ruta que solo acepta GET;405;Method Not Allowed
+La petición trae un JSON mal formado que el servidor no entiende;400;Bad Request
+Nginx no recibe una respuesta válida de PHP-FPM porque el servicio está caído;502;Bad Gateway: el que está detrás no contesta bien
+El navegador ya tiene el recurso en caché y no ha cambiado;304;Not Modified
+Un cliente hace demasiadas peticiones a la API en muy poco tiempo;429;Too Many Requests
+Se borra un recurso con DELETE y no hay nada que devolver en el cuerpo;204;No Content
+El servidor está en mantenimiento programado y no atiende temporalmente;503;Service Unavailable

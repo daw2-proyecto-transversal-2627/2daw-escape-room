@@ -1,0 +1,26 @@
+termino;definicion
+middleware;Capa que intercepta la petición antes de que llegue al controlador
+endpoint;URL concreta de una API que atiende una operación
+hoisting;Comportamiento de JavaScript que eleva las declaraciones al inicio de su ámbito
+framework;Marco de trabajo que da estructura y herramientas para construir aplicaciones
+cookie;Pequeño dato que el servidor pide al navegador que guarde y le devuelva en cada petición
+callback;Función que se pasa como argumento para que otra la ejecute más tarde
+promesa;Objeto de JavaScript que representa un valor que llegará en el futuro
+closure;Función que recuerda las variables del ámbito donde se creó
+namespace;Espacio de nombres que evita choques entre clases con el mismo nombre
+constructor;Método que se ejecuta al crear un objeto con new
+herencia;Mecanismo por el que una clase recibe atributos y métodos de otra
+interfaz;Contrato que obliga a una clase a implementar ciertos métodos
+despliegue;Proceso de poner una aplicación en un servidor para que la usen los usuarios
+repositorio;Almacén donde Git guarda el código y su historial de cambios
+contenedor;Proceso aislado que empaqueta una aplicación con todo lo que necesita para ejecutarse
+proxy;Intermediario que recibe peticiones y las reenvía a otro servidor
+cabecera;Línea de metadatos que acompaña a una petición o respuesta HTTP
+serializar;Convertir un objeto en texto o bytes para guardarlo o enviarlo
+enrutador;Pieza que decide qué controlador atiende cada URL
+plantilla;Fichero de vista con huecos que se rellenan con datos
+consulta;Orden que se lanza a una base de datos para obtener o modificar información
+transaccion;Conjunto de operaciones de base de datos que se confirman todas o ninguna
+selector;Patrón de CSS que indica a qué elementos se aplica una regla
+responsive;Diseño que se adapta al tamaño de la pantalla
+localhost;Nombre que apunta siempre a tu propio equipo

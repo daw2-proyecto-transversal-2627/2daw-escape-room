@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<comandos>
+  <afirmacion id="c1" correcta="falso">
+    <texto>git stash borra definitivamente los cambios no confirmados.</texto>
+    <pista>Los guarda en una pila para recuperarlos después</pista>
+  </afirmacion>
+  <afirmacion id="c2" correcta="verdadero">
+    <texto>chmod 755 da todos los permisos al propietario y lectura y ejecución al resto.</texto>
+    <pista>7 = rwx, 5 = r-x</pista>
+  </afirmacion>
+  <afirmacion id="c3" correcta="falso">
+    <texto>git commit sube los cambios al repositorio remoto de GitHub.</texto>
+    <pista>Para subir hace falta otro comando</pista>
+  </afirmacion>
+  <afirmacion id="c4" correcta="verdadero">
+    <texto>ls -la muestra también los ficheros ocultos.</texto>
+    <pista>La a es de all</pista>
+  </afirmacion>
+  <afirmacion id="c5" correcta="verdadero">
+    <texto>systemctl reload nginx relee la configuración sin cortar las conexiones activas.</texto>
+    <pista>Reload no es restart</pista>
+  </afirmacion>
+  <afirmacion id="c6" correcta="verdadero">
+    <texto>Por defecto, git pull equivale a git fetch seguido de git merge.</texto>
+    <pista>Traer y fusionar</pista>
+  </afirmacion>
+  <afirmacion id="c7" correcta="verdadero">
+    <texto>rm -r carpeta borra la carpeta y todo su contenido.</texto>
+    <pista>La r es de recursivo</pista>
+  </afirmacion>
+  <afirmacion id="c8" correcta="falso">
+    <texto>git checkout -b nueva crea la rama nueva pero no se cambia a ella.</texto>
+    <pista>Para crearla sin cambiarse está git branch</pista>
+  </afirmacion>
+  <afirmacion id="c9" correcta="falso">
+    <texto>chown www-data:www-data fichero cambia los permisos de lectura y escritura del fichero.</texto>
+    <pista>chown cambia el propietario; los permisos son cosa de chmod</pista>
+  </afirmacion>
+  <afirmacion id="c10" correcta="verdadero">
+    <texto>pwd muestra la ruta del directorio en el que estás.</texto>
+    <pista>print working directory</pista>
+  </afirmacion>
+  <afirmacion id="c11" correcta="verdadero">
+    <texto>git log --oneline muestra cada commit en una sola línea.</texto>
+    <pista>El nombre de la opción lo dice todo</pista>
+  </afirmacion>
+  <afirmacion id="c12" correcta="falso">
+    <texto>nginx -t reinicia Nginx si la configuración es correcta.</texto>
+    <pista>Solo comprueba</pista>
+  </afirmacion>
+  <afirmacion id="c13" correcta="falso">
+    <texto>Añadir un fichero a .gitignore hace que Git deje de seguirlo aunque ya esté confirmado en el repositorio.</texto>
+    <pista>.gitignore solo afecta a ficheros que Git todavía no sigue</pista>
+  </afirmacion>
+  <afirmacion id="c14" correcta="verdadero">
+    <texto>tail -f /var/log/nginx/error.log muestra las líneas nuevas del log según se escriben.</texto>
+    <pista>La f es de follow</pista>
+  </afirmacion>
+  <afirmacion id="c15" correcta="falso">
+    <texto>git branch -d main borra la rama main del repositorio remoto.</texto>
+    <pista>git branch -d trabaja con ramas locales</pista>
+  </afirmacion>
+</comandos>

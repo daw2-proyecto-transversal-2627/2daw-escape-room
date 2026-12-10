@@ -1,0 +1,72 @@
+### p1
+CODIGO:
+<?php
+___();
+$_SESSION['usuario'] = 'ana';
+RESPUESTA: session_start|session_start()
+PISTA: Sin esta llamada, $_SESSION no sobrevive entre peticiones
+
+### p2
+CODIGO:
+<?php
+$nombre = $_GET['nombre'] ?? '';
+echo 'Hola, ' . ___($nombre);
+RESPUESTA: htmlspecialchars
+PISTA: Evita que un <script> enviado por el usuario se ejecute en la página (XSS)
+
+### p3
+CODIGO:
+<?php
+$alumnos = ['Ane', 'Jon', 'Sara'];
+echo 'Hay ' . ___($alumnos) . ' alumnos';
+RESPUESTA: count|sizeof
+PISTA: Cuenta los elementos de un array
+
+### p4
+CODIGO:
+<form method="post" action="alta.php">
+    <input type="email" name="email">
+    <button>Enviar</button>
+</form>
+<?php
+// alta.php
+$email = ___['email'] ?? '';
+RESPUESTA: $_POST|$_REQUEST
+PISTA: Mira el atributo method del formulario
+
+### p5
+CODIGO:
+<?php
+$notas = ['DWES' => 8, 'Despliegue' => 7];
+___ ($notas as $modulo => $nota) {
+    echo "$modulo: $nota<br>";
+}
+RESPUESTA: foreach
+PISTA: Recorre arrays, también asociativos
+
+### p6
+CODIGO:
+<?php
+$linea = 'Ane;Desarrollo;32000';
+$campos = ___(';', $linea);
+echo $campos[1]; // Desarrollo
+RESPUESTA: explode
+PISTA: Lo contrario de implode
+
+### p7
+CODIGO:
+<?php
+// Patrón PRG: tras guardar los datos, redirigimos al listado
+___('Location: listado.php');
+exit;
+RESPUESTA: header
+PISTA: Envía una cabecera HTTP
+
+### p8
+CODIGO:
+<?php
+$json = file_get_contents('datos.json');
+$datos = ___($json, true);
+echo $datos['titulo'];
+RESPUESTA: json_decode
+PISTA: El segundo parámetro true devuelve un array asociativo

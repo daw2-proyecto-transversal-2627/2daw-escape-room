@@ -1,0 +1,91 @@
+[
+  {
+    "id": "n1",
+    "pregunta": "¿Qué comando comprueba la sintaxis de la configuración de Nginx?",
+    "opciones": ["nginx -t", "nginx -s check", "systemctl test nginx", "nginx --verify"],
+    "correcta": 0,
+    "pista": "t de test"
+  },
+  {
+    "id": "n2",
+    "pregunta": "En Debian/Ubuntu, ¿en qué carpeta se guardan los server blocks disponibles?",
+    "opciones": ["/etc/nginx/sites-available", "/var/www/html", "/etc/nginx/conf", "/usr/share/nginx"],
+    "correcta": 0,
+    "pista": "Disponibles, en inglés"
+  },
+  {
+    "id": "n3",
+    "pregunta": "¿Cómo se habilita un sitio que está en sites-available?",
+    "opciones": [
+      "Creando un enlace simbólico en sites-enabled",
+      "Copiando el sitio a /var/www",
+      "Añadiéndolo a /etc/hosts",
+      "Reiniciando el servidor"
+    ],
+    "correcta": 0,
+    "pista": "ln -s"
+  },
+  {
+    "id": "n4",
+    "pregunta": "¿Qué directiva envía las peticiones .php a PHP-FPM?",
+    "opciones": ["fastcgi_pass", "proxy_php", "php_handler", "cgi_redirect"],
+    "correcta": 0,
+    "pista": "PHP-FPM habla el protocolo FastCGI"
+  },
+  {
+    "id": "n5",
+    "pregunta": "¿Qué directiva indica el nombre de dominio al que responde un server block?",
+    "opciones": ["server_name", "host", "domain", "listen"],
+    "correcta": 0,
+    "pista": "Nombre del servidor"
+  },
+  {
+    "id": "n6",
+    "pregunta": "¿Qué registro DNS asocia un nombre de dominio a una dirección IPv4?",
+    "opciones": ["A", "AAAA", "MX", "CNAME"],
+    "correcta": 0,
+    "pista": "El más corto de todos"
+  },
+  {
+    "id": "n7",
+    "pregunta": "¿Qué fichero permite falsear la resolución de nombres en tu equipo para hacer pruebas?",
+    "opciones": ["/etc/hosts", "/etc/resolv.conf", "/etc/nginx/hosts.conf", "/var/dns"],
+    "correcta": 0,
+    "pista": "En Windows está en C:\\Windows\\System32\\drivers\\etc"
+  },
+  {
+    "id": "n8",
+    "pregunta": "¿Qué comando aplica la nueva configuración de Nginx sin cortar las conexiones activas?",
+    "opciones": ["systemctl reload nginx", "systemctl stop nginx", "nginx -t", "kill -9 nginx"],
+    "correcta": 0,
+    "pista": "Recargar, no reiniciar"
+  },
+  {
+    "id": "n9",
+    "pregunta": "¿Con qué usuario se ejecutan normalmente Nginx y PHP-FPM en Debian/Ubuntu?",
+    "opciones": ["www-data", "root", "nginx-admin", "apache"],
+    "correcta": 0,
+    "pista": "Lleva la web en el nombre"
+  },
+  {
+    "id": "n10",
+    "pregunta": "¿Qué directiva indica la carpeta desde la que Nginx sirve los ficheros de un sitio?",
+    "opciones": ["root", "index", "location", "docroot"],
+    "correcta": 0,
+    "pista": "La raíz"
+  },
+  {
+    "id": "n11",
+    "pregunta": "¿En qué puerto escucha HTTPS por defecto?",
+    "opciones": ["443", "80", "8080", "22"],
+    "correcta": 0,
+    "pista": "El 80 es para HTTP"
+  },
+  {
+    "id": "n12",
+    "pregunta": "Nginx devuelve un 502. ¿Dónde miras primero?",
+    "opciones": ["/var/log/nginx/error.log", "/etc/nginx/nginx.conf", "/var/www/html/index.php", "/etc/hosts"],
+    "correcta": 0,
+    "pista": "Los errores se apuntan en algún sitio"
+  }
+]

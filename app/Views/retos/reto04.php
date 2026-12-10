@@ -1,4 +1,4 @@
-<?php
+<?php 
 /**
  * Vista de la sala 04 – El despliegue desordenado
  *

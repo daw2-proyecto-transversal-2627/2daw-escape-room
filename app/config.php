@@ -14,11 +14,11 @@ return [
     'subtitulo' => 'Escapa del servidor caído',
 
     'salas' => [
-        'reto01' => ['titulo' => 'El portero HTTP',            'posicion' => 1,  'puntos' => 100, 'fichero' => 'http_codigos.csv',      'activa' => false],
+        'reto01' => ['titulo' => 'El portero HTTP',            'posicion' => 1,  'puntos' => 100, 'fichero' => 'http_codigos.csv',      'activa' => true],
         'reto02' => ['titulo' => 'La sala de máquinas Nginx',  'posicion' => 2,  'puntos' => 100, 'fichero' => 'nginx_quiz.json',       'activa' => true],
-        'reto03' => ['titulo' => 'El PHP roto',                'posicion' => 3,  'puntos' => 120, 'fichero' => 'php_huecos.txt',        'activa' => false],
-        'reto04' => ['titulo' => 'El despliegue desordenado',  'posicion' => 4,  'puntos' => 120, 'fichero' => 'secuencias.json',       'activa' => false],
-        'reto05' => ['titulo' => 'La guerra de selectores',    'posicion' => 5,  'puntos' => 120, 'fichero' => 'css_especificidad.ini', 'activa' => false],
+        'reto03' => ['titulo' => 'El PHP roto',                'posicion' => 3,  'puntos' => 120, 'fichero' => 'php_huecos.txt',        'activa' => true],
+        'reto04' => ['titulo' => 'El despliegue desordenado',  'posicion' => 4,  'puntos' => 120, 'fichero' => 'secuencias.json',       'activa' => true],
+        'reto05' => ['titulo' => 'La guerra de selectores',    'posicion' => 5,  'puntos' => 120, 'fichero' => 'css_especificidad.ini', 'activa' => true],
         'reto06' => ['titulo' => 'La consola maldita',         'posicion' => 6,  'puntos' => 120, 'fichero' => 'js_salida.json',        'activa' => false],
         'reto07' => ['titulo' => 'El detective SQL',           'posicion' => 7,  'puntos' => 130, 'fichero' => 'sql_detective.json',    'activa' => false, 'tabla' => 'empleados.csv'],
         'reto08' => ['titulo' => 'El mensaje cifrado',         'posicion' => 8,  'puntos' => 130, 'fichero' => 'palabras_secretas.txt', 'activa' => false],
